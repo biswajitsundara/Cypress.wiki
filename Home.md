@@ -34,8 +34,10 @@
 * Then enter this command `npm install cypress --save-dev` this will download the desktop & CLI version of cypress tool
 * Once done then enter this command to run the test runner `node_modules\.bin\cypress open`
 * The test runner UI will open, under examples folder, click on any spec.js file, it will start executing the script.
+* Once the above steps are done, it will create a skeleton of Cypress project. 
+* If you see cypress.json file, folders like fixtures, integration, plugins, support etc then installation is successful.
 
-## Open Test Runner
+## 5. Update package.json
 Though we can use the command `node_modules\.bin\cypress open` to open the test runner every time but it looks bit odd. So the best way is to add the command in package.json
 <pre>
 {
@@ -45,4 +47,6 @@ Though we can use the command `node_modules\.bin\cypress open` to open the test 
 }
 </pre>
 Then to launch the test runner enter this command `npm run cypress:open` 
-  
+
+## Reference 
+[https://docs.cypress.io/](https://docs.cypress.io/) 
