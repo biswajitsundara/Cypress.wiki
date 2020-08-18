@@ -28,5 +28,7 @@ We have different ways to execute the script/spec files
 }</pre>
 If we run using the command `node_modules\.bin\cypress run --browser chrome` then it will execute the practice.js file first and then google.js 
 
-
+## Reference
+[https://docs.cypress.io/guides/guides/command-line.html](https://docs.cypress.io/guides/guides/command-line.html)
+<br>[https://docs.cypress.io/guides/references/configuration.html#Options](https://docs.cypress.io/guides/references/configuration.html#Options)
  
