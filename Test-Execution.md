@@ -8,7 +8,7 @@ We have different ways to execute the script/spec files
 
 ## Using CLI
 * All specs in headless mode (electron) - `node_modules\.bin\cypress run`
-* All specs in chrome browser - node_modules\.bin\cypress run --browser chrome
+* All specs in chrome browser - `node_modules\.bin\cypress run --browser chrome`
 * Run a single spec file (headless) - `node_modules\.bin\cypress run --spec "cypress\integration\practice.js"`
 * Run a single spec file in chrome browser - 
 <br>`node_modules\.bin\cypress run --browser chrome --spec "cypress\integration\practice.js"`
