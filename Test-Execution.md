@@ -11,7 +11,7 @@ We have different ways to execute the script/spec files
 * All specs in chrome browser - node_modules\.bin\cypress run --browser chrome
 * Run a single spec file (headless) - `node_modules\.bin\cypress run --spec "cypress\integration\practice.js"`
 * Run a single spec file in chrome browser - 
-`node_modules\.bin\cypress run --browser chrome --spec "cypress\integration\practice.js"`
+<br>`node_modules\.bin\cypress run --browser chrome --spec "cypress\integration\practice.js"`
 
 ## Execute Specs in Order
 * By default the specs will run in alphabetical order. 
