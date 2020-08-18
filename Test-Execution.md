@@ -30,5 +30,5 @@ If we run using the command `node_modules\.bin\cypress run --browser chrome` the
 
 ## Reference
 [https://docs.cypress.io/guides/guides/command-line.html](https://docs.cypress.io/guides/guides/command-line.html)
-<br>[https://docs.cypress.io/guides/references/configuration.html#Options](https://docs.cypress.io/guides/references/configuration.html#Options)
+<br>[https://docs.cypress.io/guides/references/configuration.html](https://docs.cypress.io/guides/references/configuration.html)
  
