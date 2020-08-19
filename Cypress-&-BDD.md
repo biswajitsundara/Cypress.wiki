@@ -38,3 +38,26 @@ Then I landed on home page
 </pre>
 
 ## 6. Create step definition file
+The step definition file needs to be under integration and the folder name should be same as the feature file name.
+<br>The feature file name is `Login.feature` so step definition should be in `cypress\integration\Login\login.js`
+<pre>
+Given ('I am at the login page', () => {
+    cy.visit("http://automationpractice.com/index.php?controller=authentication&back=my-account");
+})
+
+When ('I enter credentials', () => {
+    cy.get('#email').type('myname@gmail.com');
+    cy.get('#passwd').type('automation');
+    cy.get('#SubmitLogin').click();
+})
+
+Then ('I landed on home page', () => {
+    cy.get('.account').invoke('text').then((text => {
+        expect(text.trim()).to.eq('myname');
+            }));
+})
+</pre>
+
+## 7. Execute the Test
+* Open Test Runner & execute the feature file `Login.feature`
+* In terminal enter the command 
