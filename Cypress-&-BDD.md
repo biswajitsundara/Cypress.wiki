@@ -24,3 +24,17 @@ Add the below code in `package.json`
     "nonGlobalStepDefinitions": true
   }
 </pre>
+
+## 5. Create feature file
+The feature file needs to be under integration. `cypress\integration\Login.feature`
+<pre>
+@smoke
+Feature: Login to website
+
+Scenario:
+Given I am at the login page
+When I enter credentials
+Then I landed on home page
+</pre>
+
+## 6. Create step definition file
