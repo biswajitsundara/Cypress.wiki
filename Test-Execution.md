@@ -28,6 +28,16 @@ We have different ways to execute the script/spec files
 }</pre>
 If we run using the command `node_modules\.bin\cypress run --browser chrome` then it will execute the practice.js file first and then google.js 
 
+## Configuring npm test 
+We can also mention the command in package.json this way
+<pre>
+"scripts": {
+    "test": "node_modules/.bin/cypress run --browser chrome TAGS='smoke'",
+    "cypress:open": "cypress open"
+  }
+</pre>
+Then for executing the test, just enter the command `npm run test`
+
 ## Reference
 [https://docs.cypress.io/guides/guides/command-line.html](https://docs.cypress.io/guides/guides/command-line.html)
 <br>[https://docs.cypress.io/guides/references/configuration.html](https://docs.cypress.io/guides/references/configuration.html)
