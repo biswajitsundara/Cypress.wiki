@@ -62,11 +62,6 @@ Then ('I landed on home page', () => {
 * Open Test Runner & execute the feature file `Login.feature`
 * In terminal enter the command `node_modules\.bin\cypress run --browser chrome Login.feature`
 * We can use tags to run specific scenario(s) this way. `node_modules/.bin/cypress run --browser chrome TAGS='smoke'`
-* We can also mention the command in package.json this way
-<pre>
-"scripts": {
-    "test": "node_modules/.bin/cypress run --browser chrome TAGS='smoke'",
-    "cypress:open": "cypress open"
-  }
-</pre>
-Then for executing the test, just enter the command `npm run test`
+
+## Reference
+[https://github.com/TheBrainFamily/cypress-cucumber-preprocessor](https://github.com/TheBrainFamily/cypress-cucumber-preprocessor)
