@@ -37,5 +37,12 @@ Though we can use the command `node_modules\.bin\cypress open` to open the test 
 </pre>
 Then to launch the test runner enter this command `npm run cypress:open` 
 
+## 6. Create jsconfig.json
+Whenever we type cy dot, then we expect the auto suggestions to appear. To bring this in our editor we can add this line to all our script files `/// &lt;reference types="cypress" /&gt;` however the best approach will be to create `jsconfig.json` file under root folder and add the settings.
+
+
+
+
+
 ## Reference 
 [https://docs.cypress.io/](https://docs.cypress.io/) 
