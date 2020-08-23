@@ -15,12 +15,22 @@ Cypress uses only CSS selectors and has some inbuilt methods that helps in ident
 <pre>
    <b>Synatx:</b> .class
    <b>Desc:</b> Selects all elements with class="intro"
-   <b>DOM:</b> &lt;input id="email" class="form-control form-control-lg" placeholder="Email"&gt;
-   <b>Selector:</b> #email
-   <b>Example:</b> cy.get('#email').type('biswajit'); 
+   <b>DOM:</b> &lt;input id="email" class="username" placeholder="Email"&gt;
+   <b>Selector:</b> .username
+   <b>Example:</b> cy.get('.username').type('biswajit'); 
 </pre>
 
-### 1. Select elements by attribute
+### 3. Select elements by tagname.Classname
+<pre>
+   <b>Synatx:</b> tagname.class
+   <b>Desc:</b> Selects all elements with the tag where class= "classname"
+   <b>DOM:</b> &lt;a class="login" href="/my-account.html"&gt;Sign in&lt;/a&gt;
+   <b>Selector:</b> a.login
+   <b>Example:</b> cy.get('a.login').click(); 
+</pre>
+
+
+### 4. Select elements by attribute
 <pre>
    <b>Synatx:</b> [attribute=value]
    <b>Desc:</b> Selects all elements with attribute="value"
@@ -29,7 +39,7 @@ Cypress uses only CSS selectors and has some inbuilt methods that helps in ident
    <b>Example:</b> cy.get('input[type="email"]').type('biswajit'); 
 </pre>
 
-### 2. Select enabled elements
+### 5. Select enabled elements
 <pre>
    <b>Synatx:</b> [tagname:enabled]
    <b>Desc:</b> Selects every enabled <tagname> element
