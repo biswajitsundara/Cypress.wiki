@@ -50,6 +50,8 @@ To bring auto suggestions (means we type cy dot, and suggested methods should ap
 }
 </pre>
 
+## 7. Tips
+If we want to format the code in Visual Studio Editor then use the keys `Shift` + `Alt` + `F`
 
 
 ## Reference 
