@@ -1,10 +1,17 @@
 # Cypress Basics
 * Cypress is the next generation automation tool
-* It supports angular/non angular all web technologies, anything that runs on web browser
-* Cypress supports Java Script language to develop the automation scripts
-* The community edition is free but it has licensed version also
+* It can `automate anything` that runs on a browser
+* It supports all technologies angular/non angular, react etc
+* Cypress can automate `API testing` also
+* Scripts are written in `Java Script`
+* Uses `Mocha` as Testing Framework & `Chai` assertion library
+* The community edition is `free` but it has licensed version also
+* The licensed version has `dash board` service which is not in the community edition
+* Cypress directly interacts with browser DOM so it's different from Selenium
+* Because Selenium uses browser drivers to interact with browsers
 
 ## Benefits of using Cypress
 * Cypress has automatic waiting mechanism so it really helps reducing flaky tests
 * It offers time travel, we can easily check how exactly the DOM is changing for every step
 * It captures all the screenshots/videos that helps in debugging
+* We can modify the script and upon save it will automatically execute if it's in run mode.
