@@ -20,3 +20,4 @@
 * Cypress doesn't and will never support multiple tabs
 * Similarly it doesn't support multiple browsers (windows)
 * It doesn't support domain change, means (your site -> third party site) won't work.
+* It doesn't support any other protocols except "https" or "http" 
