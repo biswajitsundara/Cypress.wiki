@@ -50,7 +50,14 @@ To bring auto suggestions (means we type cy dot, and suggested methods should ap
 }
 </pre>
 
-## 7. Tips
+## Alternate Download
+Let's say if your company has any proxy or you are having trouble downloading through npm then you can use this approach to install cypress.
+* Download the cypress zip file : [https://docs.cypress.io/guides/getting-started/installing-cypress.html#Direct-download](Direct-download)
+* Give this command `set CYPRESS_INSTALL_BINARY=\local\path\to\cypress.zip`
+* Then use this command `npm install cypress`
+* Now it will not download from internet using npm, it will download from the local zip file.
+
+## Tips & Tricks
 If we want to format the code in Visual Studio Editor then use the keys `Shift` + `Alt` + `F`
 
 
