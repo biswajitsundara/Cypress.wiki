@@ -2,6 +2,8 @@
 * Cypress has default the folder `fixtures` and all the data files should be kept here
 * We can also create sub folders under fixtures to organize our test data
 * We can place any file type JSON (most popular), CSV, txt, png, java script, html files etc
+* When we mention the file name in fixture, no need to mention the file extension
+* It automatically searches for the file under fixture folder and picks the file that matches the name.
 
 ## Create the file
 cypress/fixtures/credentials.json
@@ -31,5 +33,32 @@ describe('Fixture Test Suite', () => {
         })
         
     })
+})
+</pre>
+
+## Fixture & Hooks
+
+If we have multiple tests consuming the data then we can put the fixture block in the before each method. I always recommend even though there are no multiple tests, we can place the fixture part in before block so that it reads the data before the test execution and our test block contains only codes related to the test flow.
+
+<pre>
+/// &lt;reference types="cypress" /&gt;
+
+describe('Fixture Test Suite', () => {
+
+    let testdata;
+    
+    before(function () {
+        cy.fixture('credentials').then((data) => {
+            testdata=data;
+        })
+    })
+
+    it('Basic practice website', () => {
+        cy.visit("http://automationpractice.com/index.php?controller=authentication&back=my-account");
+        cy.get('#email').type(testdata.email);
+        cy.get('#passwd').type(testdata.password);
+        cy.get('#SubmitLogin').click();
+    })
+
 })
 </pre>
