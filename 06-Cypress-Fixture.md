@@ -62,3 +62,12 @@ describe('Fixture Test Suite', () => {
 
 })
 </pre>
+
+## How to Read/Write to Files
+<pre>cy.writeFile('Sample.txt','Hello World');
+cy.writeFile('Sample.txt','I am Biswajit',{flag:'a+'});   
+cy.readFile('Sample.txt').should('contains','Hello World');
+</pre>
+* If we set the flag a+ then it will append to the file, else it will overwrite the file.
+* The exact file path needs to be given, my files are under root folder so I have just given the file name
+* Unlike fixtures, we will have to mention the file extension else it won't work. 
