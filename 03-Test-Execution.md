@@ -12,6 +12,8 @@ We have different ways to execute the script/spec files
 
 * Run a single spec file (headless):
 <br>`node_modules\.bin\cypress run --spec "cypress\integration\practice.js"`
+* Run spec files from a folder 
+<br>`node_modules\.bin\cypress run --spec "cypress\integration\demo\**\*"`
 * Run a single spec file in chrome browser:
 <br>`node_modules\.bin\cypress run --browser chrome --spec "cypress\integration\practice.js"`
 
@@ -29,11 +31,26 @@ We have different ways to execute the script/spec files
 If we run using the command `node_modules\.bin\cypress run --browser chrome` then it will execute the practice.js file first and then google.js 
 
 ## Configuring npm test 
-We can also mention the command in package.json this way
+1) We can also mention the command in package.json this way
 <pre>
 "scripts": {
-    "test": "node_modules/.bin/cypress run --browser chrome TAGS='smoke'",
-    "cypress:open": "cypress open"
+    "test": "node_modules/.bin/cypress run --browser chrome"
+  }
+</pre>
+Then for executing the test, just enter the command `npm run test`
+
+2) Using the Cypress run command
+<pre>
+"scripts": {
+    "test": "cypress run --browser chrome"
+  }
+</pre>
+Then for executing the test, just enter the command `npm run test`
+
+3) Using the Cypress Test Runner
+<pre>
+"scripts": {
+    "test": "cypress open"
   }
 </pre>
 Then for executing the test, just enter the command `npm run test`
