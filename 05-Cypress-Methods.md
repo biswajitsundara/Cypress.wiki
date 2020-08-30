@@ -16,5 +16,9 @@
 * The `cy.visit()` method waits for the page to fire it's load event
 * It may time out waiting for the page to fire its `load event`.
 
-  
+## 2. Then Command [ _.then()_ ]
+* The then() command allows us to work with the subject yielded from the previous command
+* It works in same way as promises work
+* Then command can be used for `debugging`, `extract values`, `aliases`
+* Example: `cy.get('.nav').then(($nav) => {})`
 
