@@ -34,23 +34,12 @@ cy.get("table[name='BookTable'] > tbody > tr td:nth-child(2)").each(($e, index, 
      });
 </pre>
 
-### 4. Get the column index
+### 4. Validate content of a row
 <pre>
-cy.get("table[name='BookTable'] > tbody > tr th").each(($e, index, $list) => {
-            const text = $e.text();
-            if (text.includes("Subject")) {
-                //console.log("column index=" + index);
-                expect(index).to.equal(2);
-            }     
-  })
-</pre>
-### 5. Get the row index
-<pre>
-cy.get("table[name='BookTable'] > tbody > tr td").each(($e, index, $list) => {
-            const text = $e.text();
-            if (text.includes("Master In Selenium")) {
-                //console.log("Row index=" + index);
-                expect(index).to.equal(12);
-            }  
-  })
+cy.get('td').contains('Learn Java').parent('tr').within(() => {
+            // all searches are automatically rooted to the found tr element
+            cy.get('td').eq(1).contains('Mukesh')
+            cy.get('td').eq(2).contains('Java')
+            cy.get('td').eq(3).contains('500')
+ })
 </pre>
