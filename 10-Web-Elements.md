@@ -44,3 +44,11 @@ cy.get('td').contains('Learn Java').parent('tr').within(() => {
             cy.get('td').eq(3).contains('500')
  })
 </pre>
+
+### 5. Find the number of rows and columns
+<pre>
+const rows= cy.get("table[name='BookTable'] > tbody > tr").its('length');
+const cols = cy.get("table[name='BookTable'] > tbody > tr th").its('length');
+console.log(rows)
+console.log(cols)
+</pre>
