@@ -1,3 +1,29 @@
+# Handling Drop Downs
+HTML drop downs will be like this
+
+<pre>
+&lt;select name="cars" id="cars"&gt;
+  &lt;option value="volvo"&gt;Volvo&lt;/option&gt;
+  &lt;option value="saab"&gt;Saab&lt;/option&gt;
+  &lt;option value="mercedes"&gt;Mercedes&lt;/option&gt;
+  &lt;option value="audi"&gt;Audi&lt;/option&gt;
+&lt;/select&gt;
+</pre>
+
+###1. How to check the default drop down text
+<pre>
+cy.get("#cars").invoke('val').then((text)=>{
+            let defaultText = text.toString();
+            expect(defaultText).to.equals('volvo');
+       })
+</pre>
+
+###2. How to select an option in the drop down 
+<pre>
+cy.get('#cars').select('mercedes').should('have.value','mercedes'); 
+</pre>
+
+
 # Handling Web Tables
 Cypress can handle web tables. This HTML element starts with tag &lt;table&gt; and for each row there's a &lt;tr&gt; and for each column there's a &lt;td&gt; tag. Based on the nature of the web element there are two types of web tables 
 * static - The row & column count remains same  
