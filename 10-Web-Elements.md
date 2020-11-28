@@ -10,7 +10,7 @@ HTML drop downs will be like this
 &lt;/select&gt;
 </pre>
 
-###1. How to check the default drop down text
+### 1. How to check the default drop down text
 <pre>
 cy.get("#cars").invoke('val').then((text)=>{
             let defaultText = text.toString();
@@ -18,7 +18,7 @@ cy.get("#cars").invoke('val').then((text)=>{
        })
 </pre>
 
-###2. How to select an option in the drop down 
+### 2. How to select an option in the drop down 
 <pre>
 cy.get('#cars').select('mercedes').should('have.value','mercedes'); 
 </pre>
