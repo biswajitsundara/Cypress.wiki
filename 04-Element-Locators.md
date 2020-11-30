@@ -159,3 +159,24 @@ Here the `$el` refers to the current element
 <br>index is the counter & `$list` is the element list
 <br>we can use any cypress command wrapping the `$el` with `cy.wrap`
 <br>If we want to use jquery methods then we can directly apply on `$el`.
+
+
+### 8. Fetch Text From Element
+Cypress doesn't have any method to fetch the text. So we need to use Jquery methods.
+
+<pre> 
+  cy.get('h1.logo-font').then((ele)=>{
+        const text = ele.text();
+        cy.log(text);
+  })
+</pre>
+
+we can use 'invoke' text method also
+
+<pre>
+cy.get('h1.logo-font').invoke('text').then( (text => {
+      expect(text.trim()).to.eq('conduit')                    
+}));
+</pre>
+
+Reference: https://docs.cypress.io/faq/questions/using-cypress-faq.html#How-do-I-get-an-element%E2%80%99s-text-contents
