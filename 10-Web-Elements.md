@@ -1,3 +1,29 @@
+# Handling Checkboxes
+We need to use `check()` method to tick a checkbox and `uncheck()` method to untick
+
+<b>DOM</b>
+<pre>
+&lt;input type="checkbox" name="love" value="love" id="love"&gt;
+&lt;label for="love"&gt; Check if you love this website!&lt;/label&gt;
+</pre> 
+
+<b>Code To Test</b>
+
+<pre>
+cy.visit('https://html.com/input-type-checkbox/');
+
+//check
+cy.get('#love').check().should('be.checked').and('have.value', 'love');
+cy.get('#love').next('label').should('have.text',' Check if you love this website!');
+
+//uncheck
+cy.get('#love').uncheck().should('not.be.checked');
+</pre>
+
+Here we can see the label has the text that displays for the checkbox 
+<br>so if we want to validate then we need to use `next('label')` method 
+<br>it will check just after the checkbox the label tag has the specific text.
+
 # Handling Drop Downs
 HTML drop downs will be like this
 
