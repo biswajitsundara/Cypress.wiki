@@ -16,6 +16,7 @@ Cypress is the next generation automation tool that aims to solve all the pain p
 * It offers time travel, we can easily check how exactly the DOM is changing for every step
 * It captures all the screenshots/videos that helps in debugging
 * We can modify the script and upon save it will automatically execute if it's in run mode.
+* Cypress can automate UI+API both so we have more control on automating the application
 
 ## Limitations of Cypress
 * Cypress doesn't and will never support multiple tabs
