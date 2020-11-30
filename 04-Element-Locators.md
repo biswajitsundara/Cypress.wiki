@@ -58,8 +58,46 @@ We can also use `tagname[attribute=value] `. Example here = `input[type="email"]
 
 # Cypress Locator Strategy
 
-### 1. Contains
-Gets the DOM element containing the text.
+### 1. Get Element 
+
+
+### 2. Find Element 
+Find Elements under parent. If we use `cy.get()` it will search for the element on the entire document
+<br>However if we append `find()` and chain it then the scope of the searching will be limited to the parent element
+<br>Means it will find elements under the parent element.
+
+<b>DOM:</b>
+<pre>   &lt;form&gt;
+   &lt;input type="email" class="form-control form-control-lg" placeholder="Email"&gt;
+   &lt;input type="password" class="form-control form-control-lg" placeholder="Password"&gt;
+   &lt;/form&gt;
+</pre>
+<b>Syntax:</b> `cy.get('parentselector').find('childselector') `
+
+<b>Selector:</b>`cy.get('form').find('input');`
+
+This command we can use in tables, list elements etc.
+
+
+### 3. Select Element By Index
+When `cy.get()` method returns a list of elements and we want to select a particular element based on index. 
+<br>Then we can use the `eq()` method along with the `get()` method.
+
+<b>DOM:</b>
+<pre>   &lt;form&gt;
+   &lt;input type="email" class="form-control form-control-lg" placeholder="Email"&gt;
+   &lt;input type="password" class="form-control form-control-lg" placeholder="Password"&gt;
+   &lt;/form&gt;
+</pre>
+
+<b>Selector:</b>`cy.get('selector').eq('index')`
+
+<b>Example:</b>`cy.get('input').eq(0).type("user@test.com");`
+
+Note: The index starts from zero(0)
+
+### 1. Select Element based on text. (Contains)
+Using `contains()` method we can fetch DOM element containing the specific text.
 **<br><br>Example 1:**
 <pre>
 &lt;button type="submit" class="btn btn-default"&gt;Submit&lt;/button&gt;
