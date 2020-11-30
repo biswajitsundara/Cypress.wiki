@@ -96,7 +96,7 @@ When `cy.get()` method returns a list of elements and we want to select a partic
 
 Note: The index starts from zero(0)
 
-### 1. Select Element based on text. (Contains)
+### 4. Select Element based on text. (Contains)
 Using `contains()` method we can fetch DOM element containing the specific text.
 **<br><br>Example 1:**
 <pre>
@@ -114,7 +114,7 @@ This can be located using contains method.
 We can also first locate the form using the class name & then use contains for the button text. 
 <br>`cy.get('.user_reg').contains('Log In')`
 
-### 2. Select visible Elements
+### 5. Select visible Elements
 Cypress supports jquery methods. Let's say you are trying to locate some elements and it has hidden elements too. 
 <br>The best way is to filter out the invisible ones and select only the visible elements
 
@@ -123,3 +123,39 @@ Cypress supports jquery methods. Let's say you are trying to locate some element
 <b>Example:</b> `cy.get(input:visible);`
 
 This will select only input elements those are visible on the page.
+
+
+### 6. Use Chained methods to locate
+Let's say we have lists and we want to follow the below strategy to locate element.
+Find the parent list element (ul) 
+<br>-> find the list item (li) 
+<br>-> Then select the second list item 
+<br>-> check the text 
+<br>-> Then click
+
+<b>Example:</b>`cy.get('ul.nav.navbar-nav').find('li').eq(1).contains('Sign in').click();`
+
+We can use this type of approach for selecting a navigation menu item, selecting from table, shopping cards etc.
+
+### 7. Iterate over Elements
+Lets say we have a menu list and we need to select menu item based on the text. 
+<br>In this case we need to iterate over all elements under the menu list and compare with the desired text, 
+<br>once found, we need to click on it. Cypress allows us to iterate over elements using `.each()` method
+
+<b>Demo Site:</b> https://react-redux.realworld.io/#/?_k=30112w
+<pre>
+cy.get('ul.nav.navbar-nav').find('li').each(($el, index, $list) => {
+
+            const menuText = $el.text();
+            console.log(menuText);
+            if(menuText.includes('Sign in'))
+            {
+                console.log('condition satisfy');
+                cy.wrap($el).click();
+            }  
+   });
+</pre>
+Here the `$el` refers to the current element
+<br>index is the counter & `$list` is the element list
+<br>we can use any cypress command wrapping the `$el` with `cy.wrap`
+<br>If we want to use jquery methods then we can directly apply on `$el`.
