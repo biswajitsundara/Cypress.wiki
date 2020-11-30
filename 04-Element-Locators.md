@@ -10,6 +10,7 @@ Cypress uses only CSS selectors and has some inbuilt methods that helps in ident
    <b>Selector:</b> #email
    <b>Example:</b> cy.get('#email').type('biswajit'); 
 </pre>
+We can also use `tagname#id`. Example here = `input#email`
 
 ### 2. Select elements by Class name
 <pre>
@@ -19,27 +20,20 @@ Cypress uses only CSS selectors and has some inbuilt methods that helps in ident
    <b>Selector:</b> .username
    <b>Example:</b> cy.get('.username').type('biswajit'); 
 </pre>
+We can also use `tagname.classname` Example here = `input.username`
 
-### 3. Select elements by tagname.Classname
-<pre>
-   <b>Synatx:</b> tagname.class
-   <b>Desc:</b> Selects all elements with the tag where class= "classname"
-   <b>DOM:</b> &lt;a class="login" href="/my-account.html"&gt;Sign in&lt;/a&gt;
-   <b>Selector:</b> a.login
-   <b>Example:</b> cy.get('a.login').click(); 
-</pre>
-
-
-### 4. Select elements by attribute
+### 3. Select elements by attribute
 <pre>
    <b>Synatx:</b> [attribute=value]
    <b>Desc:</b> Selects all elements with attribute="value"
    <b>DOM:</b> &lt;input type="email" class="form-control form-control-lg" placeholder="Email"&gt;
-   <b>Selector:</b> input[type="email"]
-   <b>Example:</b> cy.get('input[type="email"]').type('biswajit'); 
+   <b>Selector:</b> [type="email"]
+   <b>Example:</b> cy.get('[type="email"]').type('biswajit'); 
 </pre>
 
-### 5. Select enabled elements
+We can also use `tagname[attribute=value] `. Example here = `input[type="email"]`
+ 
+### 4. Select enabled elements
 <pre>
    <b>Synatx:</b> [tagname:enabled]
    <b>Desc:</b> Selects every enabled <tagname> element
@@ -47,6 +41,20 @@ Cypress uses only CSS selectors and has some inbuilt methods that helps in ident
    <b>Selector:</b> input:enabled
    <b>Example:</b> cy.get('input:enabled').get('input[type="email"]').type("sundara");
 </pre>
+
+### 5. Select child elements
+<pre>
+   <b>Synatx:</b> parenttagname childtagname (there's a space in between) 
+   <b>Desc:</b> Selects all children under the parent tag. Let's say we have a form and under that input elements.
+   <b>DOM:</b> 
+   &lt;form&gt;
+   &lt;input type="email" class="form-control form-control-lg" placeholder="Email"&gt;
+   &lt;input type="password" class="form-control form-control-lg" placeholder="Password"&gt;
+   &lt;/form&gt; 
+   <b>Selector:</b> form input
+   <b>Example:</b> cy.get('form input').type("sundara");
+</pre>
+
 
 # Cypress Locator Strategy
 
