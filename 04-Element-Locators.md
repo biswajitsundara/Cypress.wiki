@@ -76,3 +76,12 @@ This can be located using contains method.
 We can also first locate the form using the class name & then use contains for the button text. 
 <br>`cy.get('.user_reg').contains('Log In')`
 
+### 2. Select visible Elements
+Cypress supports jquery methods. Let's say you are trying to locate some elements and it has hidden elements too. 
+<br>The best way is to filter out the invisible ones and select only the visible elements
+
+<b>Syntax:</b> `cy.get('locator:visible');`
+
+<b>Example:</b> `cy.get(input:visible);`
+
+This will select only input elements those are visible on the page.
