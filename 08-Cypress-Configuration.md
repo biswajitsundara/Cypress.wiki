@@ -1,16 +1,19 @@
 We can configure cypress settings for our project using the file `cypress.json`
+* If we want to override any configuration property then we need to define it in this file else it will consider the default settings
+* If the cypress.json file is blank then we are running our tests with cypress default configuration.
+* Go to test runner -> Click on the tab `settings`-> Expand `configuration` we can see all the configuration properties 
 
-### baseUrl
-We can specify the base url in cypress.json & in the spec files when we invoke cy.visit() we will pass the page to append.
+### 1. baseUrl
+We can specify the base url in `cypress.json` & in the spec files when we invoke `cy.visit()` we will pass the page to append.
 
 <pre>
-cypress.json : "baseUrl":"https://google.com"
-spec file:cy.visit("/images");
-output:It will route to https://google.com/images
+<b>cypress.json</b> : "baseUrl":"https://google.com"
+<b>spec file</b> :cy.visit("/images");
+<b>output</b> :It will route to https://google.com/images
 </pre>
 
 
-## env
+## 2. env
 We can use environment variables to run our tests with different parameters. There are different approaches how we can define the environment variables, one common approach is to use in `cypress.json` file
 <pre>
 "env": {
@@ -20,17 +23,32 @@ We can use environment variables to run our tests with different parameters. The
 * We can read the value in spec file this way `const qaurl=Cypress.env("environment");`
 * We can change it in run time. `node_modules\.bin\cypress run --env environment=qc`
 
-## defaultCommandTimeout
+## 3. defaultCommandTimeout
 This is in milliseconds, cypress will wait until this time for all DOM based commands before throwing time out.
-<br>`{"defaultCommandTimeout":4000}`
+* The cypress default time out is 4 seconds i.e 4000 ms
+* We can change it to apply in all our tests. (recommended not to use more than 10 seconds i.e 10000 ms 
+<pre>
+{
+   "defaultCommandTimeout":10000
+}
+</pre>
 
-## pageLoadTimeout
-cy.go(), cy.reload() commands fire the page load events and it waits for the time mentioned before throwing time out error.
-<br>`{"pageLoadTimeout": 60000"}`
+## 4. pageLoadTimeout
+`cy.go()`, `cy.reload()` commands fire the page load events and it waits for the time mentioned before throwing time out error.
+* The default time out is 60000 ms i.e 60 seconds.
+* We can change it to apply in all our tests (recommended not to use more than 2 minutes i.e 120000  
+<pre>
+ {
+    "pageLoadTimeout": 120000
+ }
+</pre>
 
-
-## testFiles
-We can explicitly define which are our test files by specifying the name or file pattern. Also remember if we want to execute files in a particular order then we can specify the file names here and it will follow the sequencing.
+## 5. testFiles
+We can explicitly define which are our test files by specifying the name or file pattern.
+* By default the setting is `"testFiles": "**/*.*"`
+* Execute files in a particular order, we can specify the file names here and it will follow the sequencing.
+* Test files of only specific extension (example ts files) then `"testFiles": "**/*.ts"`
+* Test files from only specific folder (example testcases folder) then `"testFiles": "testcases/*.*"`
 <pre>
 "testFiles": [
         "practice.js",
@@ -38,6 +56,18 @@ We can explicitly define which are our test files by specifying the name or file
         "basictests/*.js",
         "complextests/*.js"
     ] 
+</pre>
+
+## 6. View Port
+* The browser's viewport is the area of the window in which web content can be seen. 
+* This is often not the same size as the rendered page, in which case the browser provides scrollbars for the user to scroll around and access all the content. 
+* Always make sure to set the view port in your project else you might run into issues.
+* The default view port width is 1000 px & height is 660 px;
+<pre>
+{
+    "viewportWidth":1000
+    "viewportHeight":660
+}
 </pre>
 
 ## Overriding in Command Line
@@ -60,7 +90,7 @@ We can modify configurations using `Cypress.config()`
 * screenshots
 * videos
 * browser
-* view port
+
 <br>Check the complete list in cypress website - [https://docs.cypress.io/guides/references/configuration.html#Options](https://docs.cypress.io/guides/references/configuration.html#Options)
 
 ## How to Check Applied Configuration
