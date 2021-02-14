@@ -179,4 +179,10 @@ cy.get('h1.logo-font').invoke('text').then( (text => {
 }));
 </pre>
 
-Reference: https://docs.cypress.io/faq/questions/using-cypress-faq.html#How-do-I-get-an-element%E2%80%99s-text-contents
+### 9. Selects elements with attribute starts with text
+<pre>
+<b>DOM:</b> &lt;button class="btn btn-lg btn-primary pull-xs-right" type="submit"&gt;Sign in&lt;/button&gt;
+<b>Command:</b> cy.get('button[class^="btn"]').should('be.visible').click();
+</pre>
+
+<br><br>Reference: https://docs.cypress.io/faq/questions/using-cypress-faq.html#How-do-I-get-an-element%E2%80%99s-text-contents
