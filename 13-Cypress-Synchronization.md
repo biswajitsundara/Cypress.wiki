@@ -1,6 +1,6 @@
 ## Overview
 * Cypress is asynchronous in nature as it's a java script/type script product. However cypress team has taken care of it in the backend.
-* When we write our code. it executes asynchronously but doesn't do anything in the backend it creates a command queue and executes one after another in synchronous way.
+Cypress first runs through whole code and puts commands in queue. Once code is in queue, next command in queue will only run after all callbacks of current command are completed, thus we can use above code pattern. So use aliases.
 * Don't write additional methods for cypress commands to make it synchronous, it will break. For example don't use `async await`
 * Don't mix cypress commands and other synchronous commands, use `.then()` to create sequence
 * Incase of cypress chained command, it will execute in synchronous way.
