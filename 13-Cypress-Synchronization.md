@@ -27,3 +27,6 @@ bluebird promise
 * https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html
 * https://brucelefebvre.com/blog/2019/08/26/cypress-gotchas-with-promises/
 * https://11sigma.com/blog/2019-05-08--core-cypress-lessons-we-learned-that-10x-ed-our-automation
+* https://spin.atomicobject.com/2014/12/17/asynchronous-testing-protractor-angular/
+* https://www.sohamkamani.com/blog/2016/03/14/wrapping-your-head-around-async-programming/
+* https://bridge360blog.com/2015/05/05/improving-protractor-tests-using-shared-functions-and-promises/
