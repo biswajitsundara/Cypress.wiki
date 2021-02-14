@@ -7,6 +7,23 @@
 * However if we chain non cypress commands like `jquery` etc with cypress commands then it won't run in synchronous way.
 * Example: `console.log` is asynchronous so it executes before the cypress test even starts. So use it in conjuction with then command
 
+<br><br>
+<pre>cypress.promise.all
+cypress chainable
+bluebird promise
+</pre>
+
+
+
 ## Reference
 * https://docs.cypress.io/guides/core-concepts/introduction-to-cypress.html#Commands-Are-Not-Promises
 * https://www.toolsqa.com/cypress/cypress-asynchronous-nature/
+* https://www.youtube.com/watch?v=01RTj1MWec0
+* http://bluebirdjs.com/docs/api/promise.all.html
+* https://github.com/bahmutov/cypress-promise-all-test
+* https://stackoverflow.com/questions/58285668/gather-results-from-multiple-cypress-promisses
+* https://github.com/cypress-io/cypress/issues/915
+* https://stackoverflow.com/questions/58285668/gather-results-from-multiple-cypress-promisses
+* https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html
+* https://brucelefebvre.com/blog/2019/08/26/cypress-gotchas-with-promises/
+* https://11sigma.com/blog/2019-05-08--core-cypress-lessons-we-learned-that-10x-ed-our-automation
