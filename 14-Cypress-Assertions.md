@@ -7,3 +7,7 @@ Let's say we are validating the number of rows in a table, or number of items un
 ## Have text
 If we want to validate if the element has the text
 <pre>cy.get('h1.logo-font').should('have.text','conduit');</pre>
+
+## Visible
+We want to check the element is visible before performing the click operation.
+<pre>cy.get('.btn').contains('Sign in').should('be.visible').click();</pre>
