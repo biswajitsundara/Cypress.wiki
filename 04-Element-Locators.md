@@ -185,4 +185,8 @@ cy.get('h1.logo-font').invoke('text').then( (text => {
 <b>Command:</b> cy.get('button[class^="btn"]').should('be.visible').click();
 </pre>
 
+### 10. selects all elements with class btn & then filters out having the text Sign in
+<pre>cy.get('.btn').contains('Sign in').click();</pre>
+
+<br>Note: Add cypress children(), parent(), parentsUntil(), sibling(), prev(), next()
 <br><br>Reference: https://docs.cypress.io/faq/questions/using-cypress-faq.html#How-do-I-get-an-element%E2%80%99s-text-contents
