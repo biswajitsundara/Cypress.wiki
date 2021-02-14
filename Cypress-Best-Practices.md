@@ -3,3 +3,8 @@
 * implicit & explicit validations, which is faster.
 * Page object model or BDD features are not usually recommended so customize your framework but don't loose the real strength of cypress
 * You can dump the API testing tool you currently use for your project and start using Cypress. When you have both UI & API automation in one framework that would be great.
+
+## Scenario #1
+<pre>// This will not work! Cypress does not return the element synchronously.
+const $cyElement = cy.get('.element');
+</pre>
