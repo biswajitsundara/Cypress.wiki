@@ -59,7 +59,13 @@ We can also use `tagname[attribute=value] `. Example here = `input[type="email"]
 # Cypress Locator Strategy
 
 ### 1. Get Element 
-
+The get() method gets one or more elements from the DOM based on the CSS selector provided.
+<pre>
+<b>Syntax:</b>cy.get(locator);
+<b>Example1:</b>cy.get('#userid');
+<b>Example2:</b>cy.get('input');
+<b>Example3:</b>cy.get('input',{timeout:1000});     
+</pre>
 
 ### 2. Find Element 
 Find Elements under parent. If we use `cy.get()` it will search for the element on the entire document
