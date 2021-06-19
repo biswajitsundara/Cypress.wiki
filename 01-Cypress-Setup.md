@@ -15,7 +15,7 @@
 ## 3. Install Visual Studio Code IDE
 * We can use IDE like Eclipse, WebStorm however Visual Studio Code is the best IDE for TypeScript
 * This can be downloaded from here - <a href="https://code.visualstudio.com/download">https://code.visualstudio.com/download</a>
-* For older windows os - <a href="https://code.visualstudio.com/docs?dv=win">https://code.visualstudio.com/docs?dv=win</a>
+* For windows OS - <a href="https://code.visualstudio.com/docs?dv=win">https://code.visualstudio.com/docs?dv=win</a>
 * Visual studio has licensing cost but the community version is free.
 
 ## 4. Install Cypress
