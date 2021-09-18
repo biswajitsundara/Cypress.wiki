@@ -1,4 +1,3 @@
-# Cypress Basics
 Cypress is the next generation automation tool that aims to solve all the pain points of QA teams. It emphasizes on generating flack resistant reliable automation scripts
 
 * It can `automate anything` that runs on a browser
