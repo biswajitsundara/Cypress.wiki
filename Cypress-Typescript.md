@@ -1,3 +1,5 @@
+Cypress can be easily integrated with Type Script
+
 ### 1. Create an empty folder
 `mkdir demoproject`
 
