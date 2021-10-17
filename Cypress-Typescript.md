@@ -18,7 +18,7 @@ This will install the latest cypress version and the dependency will be added to
 
 The cypress test runner will be opened and it will populate the default cypress folder structure.
 ### 5. Create a dummy test with .js extension
-Create a test file under `integration` folder
+Create a test file under `integration` folder e.g `cypress/integration/basic.js`
 <pre>
 describe('demo test suite', ()=&gt;{
 
@@ -69,8 +69,58 @@ This will generate `tsconfig.json` file with below codes.
 
 ### 9. Create the typescript test 
 * Change the file extension from `.js` to `.ts` for the file created at step #5
+* cypress/integration/basic.ts
 * Launch the test runner and run the file.
 * It should work fine.
+
+
+<hr>
+
+### The package.json dependecy section should look like below.
+<pre>
+"dependencies": {
+    "@types/node": "^14.6.2",
+    "cypress": "^4.12.1",
+    "typescript": "^4.0.2"
+  }
+</pre>
+
+### We can initiate tsconfig.json file with cypress/typesscript options also
+`tsc --init --types cypress` 
+
+This will generate the file as below.
+<pre> {
+  "compilerOptions": {
+    "target": "es5",                         
+    "module": "commonjs",                     
+     "lib": ["es5","dom"],                       
+    "types": ["cypress","node"],                     
+    "esModuleInterop": true,                  
+    
+    /* Advanced Options */
+    "skipLibCheck": true,                    
+    "forceConsistentCasingInFileNames": true  
+  },
+  "compileOnSave": false,
+  "include": [
+    "**/*.ts"
+  ]
+}
+</pre>
+
+### Google search test
+<pre>
+it('should perform basic google search', () => {
+
+    cy.visit("https://google.co.in");
+    cy.get('[name="q"]')
+      .type('subscribe')
+      .type('{enter}');
+       
+  });
+
+});
+</pre>
 
 ## Reference
 [https://docs.cypress.io/guides/tooling/typescript-support.html#Install-TypeScript](https://docs.cypress.io/guides/tooling/typescript-support.html#Install-TypeScript)
