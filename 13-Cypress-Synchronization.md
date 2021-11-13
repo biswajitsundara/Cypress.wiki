@@ -13,7 +13,7 @@ cypress chainable
 bluebird promise
 </pre>
 
-
+https://docs.w3cub.com/cypress/api/utilities/promise
 
 ## Reference
 * https://docs.cypress.io/guides/core-concepts/introduction-to-cypress.html#Commands-Are-Not-Promises
