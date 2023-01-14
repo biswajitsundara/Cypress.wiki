@@ -1,1 +1,1 @@
-![](https://github.com/biswajitsundara/Cypress/blob/master/Cypress_Sketchnotes.png)
+![](https://github.com/biswajitsundara/Cypress/blob/master/docs/sketchnotes.png)
