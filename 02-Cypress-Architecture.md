@@ -6,7 +6,7 @@ Cypress's architecture during a test consists of a Node.js process (the `server 
 * So the entire application code is injected to the application iFrame so the two iframes can talk to each other. 
 * As a result, cypress can access all the objects like DOM, Window, LocalStorage of the application.
 
-![](https://github.com/biswajitsundara/Cypress/blob/master/arcitecture.png)
+![](https://github.com/biswajitsundara/Cypress/blob/master/docs/arcitecture.png)
 
 * The test code communicates with the Node.js process via WebSockets. 
 * The Node.js process acts as a proxy for every HTTP request of the browser.
